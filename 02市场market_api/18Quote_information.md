@@ -8,67 +8,32 @@
 
 * Request parameters:
 
-  |Name|Type|Requirements|Description|
-  | :--- | :--- | :--- | :--- |
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
 
 * Return value description:
 
-  | Name | Type | Description |
-  | :--- | :--- | :--- |
-  |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |name|string|currency name|
-  |latestPrice|Bigdecimal type of decimal value|Latest transaction price|
-  |change24Hour|Bigdecimal type of decimal value | 24H up and down |
-  |low24Hour|Bigdecimal type decimal value|24H minimum|
-  |buyFee|Bigdecimal type decimal value|Buy entry fee|
-  |minBuyFee|Bigdecimal type decimal value|minimum purchase fee|
-  |latestPriceUSD|Bigdecimal type decimal value|Dollar latest price|
-  |latestPriceCNY|Bigdecimal type decimal value|RMB latest price|
-  |currencyNames|string|currency pairs apply|
-  |high24Hour|Bigdecimal type decimal value|24H highest|
-  |currencyName|string|currency pair|
-  |volume24Hour|Bigdecimal type of decimal value|24H volume|
-  |minSellFee|Bigdecimal type decimal value|minimum sell fee|
-  |currencyId|integer|currency pair ID|
-  |sellFee|Bigdecimal type of decimal value|selling fee|
-  |volumeCoin24Hour|Bigdecimal type decimal value|24H currency turnover|
-
-* Example:
-
-```
-# request
-POST https://api.5iquant.org/api/market/getQuote
-#Request.Body
-{
-  -- public parameters --
-}
-```
-```
-# response
-
-  | 名字| 类型| 描述|
+  | name | type | description |
   | :--- | :--- | :--- |
-  |success|布尔值|请求成功与否|
-  |ret|字符串|相应码|
-  |msg| 字符串 |提示信息|
-  |name|字符串|币种名|
-  |latestPrice|Bigdecimal类型的小数值|最新成交价格|
-  |change24Hour|Bigdecimal类型的小数值|24H涨跌幅|
-  |low24Hour|Bigdecimal类型的小数值|24H最低|
-  |buyFee|Bigdecimal类型的小数值|买入手续费|
-  |minBuyFee|Bigdecimal类型的小数值|最低买入手续费|
-  |latestPriceUSD|Bigdecimal类型的小数值|美元最新价|
-  |latestPriceCNY|Bigdecimal类型的小数值|人民币最新价|
-  |currencyNames|字符串|币种对适用|
-  |high24Hour|Bigdecimal类型的小数值|24H最高|
-  |currencyName|字符串|币种对|
-  |volume24Hour|Bigdecimal类型的小数值|24H成交量|
-  |minSellFee|Bigdecimal类型的小数值|最小卖出手续费|
-  |currencyId|整数|货币对ID|
-  |sellFee|Bigdecimal类型的小数值|卖出手续费|
-  |volumeCoin24Hour|Bigdecimal类型的小数值|24H货币成交额|
+  |success|Boolean|Request success or not|
+  |ret|string|corresponding code|
+  |msg| string | prompt information|
+  |name|string|currency name|
+  |latestPrice|Bigdecimal type of decimal value|Latest transaction price|
+  |change24Hour|Bigdecimal type of decimal value | 24H up and down |
+  |low24Hour|Bigdecimal type decimal value|24H minimum|
+  |buyFee|Bigdecimal type decimal value|Buy entry fee|
+  |minBuyFee|Bigdecimal type decimal value|minimum purchase fee|
+  |latestPriceUSD|Bigdecimal type decimal value|Dollar latest price|
+  |latestPriceCNY|Bigdecimal type decimal value|RMB latest price|
+  |currencyNames|string|currency pairs apply|
+  |high24Hour|Bigdecimal type decimal value|24H highest|
+  |currencyName|string|currency pair|
+  |volume24Hour|Bigdecimal type of decimal value|24H volume|
+  |minSellFee|Bigdecimal type decimal value|minimum sell fee|
+  |currencyId|integer|currency pair ID|
+  |sellFee|Bigdecimal type of decimal value|selling fee|
+  |volumeCoin24Hour|Bigdecimal type decimal value|24H currency turnover|
 
 * Example:
 
