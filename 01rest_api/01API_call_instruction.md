@@ -16,38 +16,9 @@
 
 ## /oauth/token
 
-To log in, you need to log in to [iquant] (https://api.5iquant.org/ or https://ex.5iquant.org) and get access\_token in your ** account.
+To get a token, you need to log in to [iquant] (https://api.5iquant.org/ or https://ex.5iquant.org) and get access\_token in "My - Security Settings - Get Token".
 
 >access\_token: Mark the login information of the API caller
 
 
-**Note: access\_token is equivalent to your login information. For your user information and asset security, we will refresh every 12 hours. After access\_token expires, you need to re-acquire your login information.
-
-## Generate token string
-
-The request parameters should contain access \ _token and all parameters need to be signed.
-
-#### 1. Sort all parameters in alphabetical order.
-
-
-E.g. The relevant parameters of the request are as follows:
-
-POST request:
-```
-{
-  Client_id:api-client
-  Client_secret:api
-  Grant_type: password
-  Scope read:write
-  Username: user account
-  Password: user password
-}
-```
-get:
-```
-{
-  "access_token": "9f6c7ad2-b329-4840-acb7-e6e206ebb0ce",
-  "token_type": "bearer",
-  "scope": "read write"
-}
-```
+**Note: access\_token is equivalent to your login information. For your user information and asset security. After access\_token expires, you need to re-acquire your login information.
