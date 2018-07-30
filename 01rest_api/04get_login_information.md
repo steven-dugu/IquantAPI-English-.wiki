@@ -6,22 +6,22 @@
 
 * Request parameters:
 
-  | Name | Type | Requirements | Description |
-  | :--- | :--- | :--- | :--- |
-  | client_id| string | fixed | api-client|
-  | client_secret| string | fixed | api|
-  | grant_type| string | fixed | password|
-  | scope| string | fixed | read write|
-  | username|string|non-fixed|user account information (mostly mailbox and mobile phone number)|
-  | password | string | non-fixed | user password (6-20 digits) |
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
+  | client_id| string | fixed | api-client|
+  | client_secret| string | fixed | api|
+  | grant_type| string | fixed | password|
+  | scope| string | fixed | read write|
+  | username|string|non-fixed|user account information (mostly mailbox and mobile phone number)|
+  | password | string | non-fixed | user password (6-20 digits) |
 
 * Return value description:
 
-  | Name | Type | Description |
-  | :--- | :--- | :--- |
-  |access_token|String|Requested User Login Information Token|
-  |token_type|String|Type of login information obtained by the user|
-  |scope| string | The parameter returned by the user when requesting the token is returned |
+  | name | type | description |
+  | :--- | :--- | :--- |
+  |access_token|String|Requested User Login Information Token|
+  |token_type|String|Type of login information obtained by the user|
+  |scope| string | The parameter returned by the user when requesting the token is returned |
 
 * Example:
 
