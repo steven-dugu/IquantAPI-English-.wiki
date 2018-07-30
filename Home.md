@@ -33,6 +33,14 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [User Total Assets](22User_total_assets)<br>
 * [Optional Information](23Optional_information)<br>
 * [wallet assets](25wallet_assets)<br>
+* [charged coins](26Coin)<br>
+* [Charming history](27Currency_history)<br>
+* [Add coin address](28Increase_the_coin_address)<br>
+* [Delete the coin address](29Delete_the_coin_address)<br>
+* [Treaty](30提币)<br>
+* [Tick money record](31Tick_record)<br>
+* [Asset Transfer](32Asset_transfer)<br>
+* [asset transfer record](33Asset_transfer_record)<br>
 ***
 
 If you have any problems using the API, please contact us at https://api.5iquant.org or https://ex.5iquant.org
