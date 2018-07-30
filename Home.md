@@ -18,7 +18,7 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 
 **Account API**
 * [Query login information](04get_login_information)<br>
-**Transaction API **
+**Transaction API**
 * [Currency Pair Query Order Limit](24Currency_pair_query_order_restriction)<br>
 * [Currency Pair Order](06submit_order)<br>
 * [current transaction](13Current_deal)<br>
