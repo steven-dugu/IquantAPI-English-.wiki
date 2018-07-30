@@ -8,17 +8,17 @@
 
 * Request parameters:
 
-   | Name | Type | Requirements | Description |
-   | :--- | :--- | :--- | :--- |
-   |orderId|integer|non-fixed|order number of order to be revoked|
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
+  |orderId|integer|non-fixed|order number of order to be revoked|
 
 * Return value description:
 
-   | Name | Type | Description |
-   | :--- | :--- | :--- |
-   |success|Boolean|Request success or not|
-   |ret|string|corresponding code|
-   |msg| string | prompt information|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  |success|Boolean|Request success or not|
+  |ret|string|corresponding code|
+  |msg| string | prompt information|
 
 * Example:
 
