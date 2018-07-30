@@ -8,20 +8,20 @@
 
 * Stitching parameters:
 
-   | Name | Type | Requirements | Description |
-   | :--- | :--- | :--- | :--- |
-   |${path}|String Type|Non-Fixed|Currency Pair Name (ETH_BTC)|
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
+  | ${path}| String | Non-Fixed | Currency Pair Name (ETH_BTC) |
 
 * Return value description:
 
-   | Name | Type | Description |
-   | :--- | :--- | :--- |
-   |success|Boolean|Request success or not|
-   |ret|string|corresponding code|
-   |msg| string | prompt information|
-   |minTradeNum|Bigdecimal type decimal value|minimum order quantity|
-   |minTradeCap|Bigdecimal type decimal value|minimum order amount|
-   |currencyDigitalNum|integer|order maximum number of decimal places|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  | success| Boolean |Request success or not|
+  | ret| string | corresponding code |
+  | msg| String | prompt information|
+  |minTradeNum|Bigdecimal type decimal value|minimum order quantity|
+  |minTradeCap|Bigdecimal type decimal value|minimum order amount|
+  |currencyDigitalNum|integer|order maximum number of decimal places|
 
 * Example:
 
