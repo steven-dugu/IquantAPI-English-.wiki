@@ -8,20 +8,20 @@
 
 * Request parameters:
 
-   | Name | Type | Requirements | Description |
-   | :--- | :--- | :--- | :--- |
-   | price|string|non-fixed| transaction price|
-   | num|string|non-fixed| number of transactions|
-   | type|string|non-fixed | transaction type buy (buy) sell (sell)|
-   | currencyId|integer|non-fixed|currency ID|
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
+  | price|string|non-fixed| transaction price|
+  | num|string|non-fixed| number of transactions|、
+  | type|string|non-fixed | transaction type buy (buy) sell (sell)|
+  | currencyId|integer|non-fixed|currency ID|
 
 * Return value description:
 
-   | Name | Type | Description |
-   | :--- | :--- | :--- |
-   |success|Boolean|Request success or not|
-   |ret|string|corresponding code|
-   |msg| string | prompt information|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  |success|Boolean|Request success or not|、
+  |ret|string|corresponding code|
+  |msg| string | prompt information|
 
 * Example:
 
