@@ -8,28 +8,28 @@
 
 * Stitching parameters:
 
-  | Name | Type | Requirements | Description |
-  | :--- | :--- | :--- | :--- |
-  |${path}|String Type|Non-Fixed|Currency Pair Name (ETH_BTC)|
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
+  |${path}|String Type|Non-Fixed|Currency Pair Name (ETH_BTC)|
 
 * Request parameters:
 
-  | Name | Type | Requirements | Description |
-  | :--- | :--- | :--- | :--- |
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
 
 * Return value description:
 
-  | Name | Type | Description |
-  | :--- | :--- | :--- |
-  |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |addTime|string|transaction time|
-  |money|Bigdecimal type of decimal value|amount|
-  |price|Bigdecimal type of decimal value|price|
-  |num|Bigdecimal type of decimal value|quantity|
-  |type|string|delegation type (buy) |
-  |pairName|string|currency pair|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  |success|Boolean|Request success or not|
+  |ret|string|corresponding code|
+  |msg| string | prompt information|
+  |addTime|string|transaction time|
+  |money|Bigdecimal type of decimal value|amount|
+  |price|Bigdecimal type of decimal value|price|
+  |num|Bigdecimal type of decimal value|quantity|
+  |type|string|delegation type (buy) |
+  |pairName|string|currency pair|
 
   *Example:
 
