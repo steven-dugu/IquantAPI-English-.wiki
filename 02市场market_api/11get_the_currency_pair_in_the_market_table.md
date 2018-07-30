@@ -8,17 +8,17 @@
 
 * Request parameters:
 
-   | Name | Type | Requirements | Description |
-   | :--- | :--- | :--- | :--- |
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
 
 * Return value description:
 
-   | Name | Type | Description |
-   | :--- | :--- | :--- |
-   | success| Boolean | Request success or failure |
-   | ret| string | corresponding code |
-   | msg| string | prompt information |
-   | data| An array of string types | Get the data of the currency pairs in the market table |
+  | name | type | description |
+  | :--- | :--- | :--- |
+  | success| Boolean | Request success or failure |
+  | ret| string | corresponding code |
+  | msg| string | prompt information |
+  | data| An array of string types | Get the data of the currency pairs in the market table |
 
 * Example:
 
