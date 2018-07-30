@@ -8,35 +8,35 @@
 
 * Request parameters:
 
-  | Name | Type | Requirements | Description |
-  | :--- | :--- | :--- | :--- |
-  |start|integer|non-fixed|page load|
-  |limit|Integer|Non-fixed|How many data per page|
-  |currencyId|integer|non-fixed|pass the corresponding currencyId (currency pair Id) according to user requirements|
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
+  |start|integer|non-fixed|page load|
+  |limit|Integer|Non-fixed|How many data per page|
+  |currencyId|integer|non-fixed|pass the corresponding currencyId (currency pair Id) according to user requirements|
 
 * Return value description:
 
-  | Name | Type | Description |
-  | :--- | :--- | :--- |
-  |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |pageNumber|integer|current page count|
-  |pageSize|integer|number per page|
-  |startIndex|integer|start index|
-  |totalPage|Integer|Total Pages|
-  |totalCount|integer|total number of records|
-  |closing|String|Bid rate|
-  |addTime|13 bit timestamp|delegation time|
-  |orderId|integer|order number|
-  |price|Bigdecimal type of decimal value|price|
-  |num|string|quantity|
-  |pairNames|String|Delegated currency pair name|
-  |type|string|delegation type (buy) |
-  |currencyId|integer|trusted currency pair ID|
-  |pairName|string|trusted currency pair name|
-  |navigatePages|Integer|Navigation Page Numbers|
-  |navigatepageNums|Array|All Navigation Page Numbers|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  |success|Boolean|Request success or not|
+  |ret|string|corresponding code|
+  |msg| string | prompt information|
+  |pageNumber|integer|current page count|
+  |pageSize|integer|number per page|
+  |startIndex|integer|start index|
+  |totalPage|Integer|Total Pages|
+  |totalCount|integer|total number of records|
+  |closing|String|Bid rate|
+  |addTime|13 bit timestamp|delegation time|
+  |orderId|integer|order number|
+  |price|Bigdecimal type of decimal value|price|
+  |num|string|quantity|
+  |pairNames|String|Delegated currency pair name|
+  |type|string|delegation type (buy) |
+  |currencyId|integer|trusted currency pair ID|
+  |pairName|string|trusted currency pair name|
+  |navigatePages|Integer|Navigation Page Numbers|
+  |navigatepageNums|Array|All Navigation Page Numbers|
 
 * Example:
 
