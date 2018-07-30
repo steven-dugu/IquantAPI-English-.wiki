@@ -1,6 +1,6 @@
 # Return code error description
 
-   | Code Error | type | Description|
-   | :--- | :--- | :--- |
-   | 200 | Integers | Success |
-   | -1 | Integer | Error |
+  | Code Error| type | Description|
+  | :--- | :--- | :--- |
+  | 200 | Integer | Success |
+  | -1 | Integer | Error |
