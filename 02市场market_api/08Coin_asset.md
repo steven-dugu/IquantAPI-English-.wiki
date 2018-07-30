@@ -8,24 +8,24 @@
 
 * Request parameters:
 
-  | Name | Type | Requirements | Description |
-  | :--- | :--- | :--- | :--- |
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
 
 * Return value description:
 
-  | Name | Type | Description |
-  | :--- | :--- | :--- |
-  |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |CNY|Bigdecimal type of decimal value|total valuation equivalent to RMB|
-  |USD|Bigdecimal type of decimal value | Total valuation in US dollars |
-  |num|Bigdecimal type of decimal value|total valuation equivalent to BTC|
-  |assetId|Integer|Currency Pair Id|
-  |assetLogo|string|currency icon|
-  |assetName|string|currency name|
-  |frozenNum|Bigdecimal type decimal value|freeze number|
-  |num|Bigdecimal type of decimal value|quantity|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  |success|Boolean|Request success or not|
+  |ret|string|corresponding code|
+  |msg| string | prompt information|
+  |CNY|Bigdecimal type of decimal value|total valuation equivalent to RMB|
+  |USD|Bigdecimal type of decimal value | Total valuation in US dollars |
+  |num|Bigdecimal type of decimal value|total valuation equivalent to BTC|
+  |assetId|Integer|Currency Pair Id|
+  |assetLogo|string|currency icon|
+  |assetName|string|currency name|
+  |frozenNum|Bigdecimal type decimal value|freeze number|
+  |num|Bigdecimal type of decimal value|quantity|
 
 * Example:
 
