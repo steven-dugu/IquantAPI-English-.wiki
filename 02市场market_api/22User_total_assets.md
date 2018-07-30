@@ -8,24 +8,24 @@
 
 * Request parameters:
 
-  | Name | Type | Requirements | Description|
-  | :--- | :--- | :--- | :--- |
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
 
 * Return value description:
 
-  | Name | Type | Description |
-  | :--- | :--- | :--- |
-  |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |coin|object|coin asset|
-  |coinAssets|Bigdecimal type of decimal value|equivalent to BTC quantity|
-  |coinCNY|Bigdecimal type of decimal value|shared RMB assets|
-  |coinUSD|Bigdecimal type of decimal value|combined dollar assets|
-  |otc|object|otc assets|
-  |otcAssets|Bigdecimal type of decimal value | equivalent BTC quantity|
-  |wallet|Objects | Wallet Assets |
-  |walletAssets|Bigdecimal type of decimal value | equivalent BTC quantity|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  | success | Boolean | Request success or failure |
+  | ret | string | response code |
+  | msg | String | Tips |
+  |coin|object|coin asset|
+  |coinAssets|Bigdecimal type of decimal value|equivalent to BTC quantity|
+  |coinCNY|Bigdecimal type of decimal value|shared RMB assets|
+  |coinUSD|Bigdecimal type of decimal value|combined dollar assets|
+  |otc|object|otc assets|
+  |otcAssets|Bigdecimal type of decimal value | equivalent BTC quantity|
+  |wallet|Objects | Wallet Assets |
+  |walletAssets|Bigdecimal type of decimal value | equivalent BTC quantity|
 
 * Example:
 
