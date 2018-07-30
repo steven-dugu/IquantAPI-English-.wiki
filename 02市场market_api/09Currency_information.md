@@ -8,38 +8,38 @@
 
 * Request parameters:
 
-  | Name | Type | Requirements | Description |
-  | :--- | :--- | :--- | :--- |
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
 
 * Return value description:
 
-  | Name | Type | Description |
-  | :--- | :--- | :--- |
-  | success| Boolean | Request success or failure |
-  | ret| string | response code |
-  | msg| string | prompt information |
-  | confirmBlockCount | Number | Verify Block Quantity |
-  |currencyAllMoney|Bigdecimal type of decimal value|total market value|
-  |currencyAllNum|Bigdecimal type of decimal value|Total number of coins|
-  |currencyDigitNum|Number|Number intercepts several decimal places|
-  |currencyUrl|string|link address of this currency|
-  |marketFlag|integer|whether it is market 1 is 0 no|
-  |marketId|integer||
-  |marketLogo|integer|currency icon|
-  |marketName|string|currency English logo|
-  |marketStatus|Integer|Opening the coin|
-  |marketSymbol|string||
-  |maxWithdraw|Bigdecimal type of decimal value||
-  |minChange|Bigdecimal type decimal value||
-  |minNum|Bigdecimal type of decimal value||
-  |order|integer||
-  |rootFlag|integer||
-  |rootInterface|String|Bottom interface|
-  |rootWalletId|String|root wallet ID|
-  |rootWalletSite|string|root wallet address|
-  |rpcPwd|string|rpc password|
-  |rpcUrl|string|rpc path|
-  |rpcUser|string|rpc account (username)|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  | success| Boolean | Request success or failure |
+  | ret| string | response code |
+  | msg| string | prompt information |
+  | confirmBlockCount | Number | Verify Block Quantity |
+  |currencyAllMoney|Bigdecimal type of decimal value|total market value|
+  |currencyAllNum|Bigdecimal type of decimal value|Total number of coins|
+  |currencyDigitNum|Number|Number intercepts several decimal places|
+  |currencyUrl|string|link address of this currency|
+  |marketFlag|integer|whether it is market 1 is 0 no|
+  |marketId|integer||
+  |marketLogo|integer|currency icon|
+  |marketName|string|currency English logo|
+  |marketStatus|Integer|Opening the coin|
+  |marketSymbol|string||
+  |maxWithdraw|Bigdecimal type of decimal value||
+  |minChange|Bigdecimal type decimal value||
+  |minNum|Bigdecimal type of decimal value||
+  |order|integer||
+  |rootFlag|integer||
+  |rootInterface|String|Bottom interface|
+  |rootWalletId|String|root wallet ID|
+  |rootWalletSite|string|root wallet address|
+  |rpcPwd|string|rpc password|
+  |rpcUrl|string|rpc path|
+  |rpcUser|string|rpc account (username)|
 
 * Example:
 
