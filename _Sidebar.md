@@ -7,7 +7,7 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [API call description (** must read **)](01API_call_instruction)<br>
 * [Code Error Description](02_Return_Code_error_description)<br>
 * [Common Parameter Description](03public_parameter)<br>
-**Market API **
+**Market API**
 * [Get the currency pair in the market table](11get_the_currency_pair_in_the_market_table)<br>
 * [Get Market Currency Information](09Currency_information)<br>
 * [Get market currency quote information](18Quote_information)<br>
@@ -15,9 +15,9 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [Get the latest transaction data](20latest_deal)<br>
 * [Get K-line data](05Get_K_line_graph_data)<br>
 * [Delegation Record](07Commission_record)<br>
-**Account API **
+**Account API**
 * [Query login information](04get_login_information)<br>
-**Transaction API **
+**Transaction API**
 * [Currency Pair Query Order Limit](24Currency_pair_query_order_restriction)<br>
 * [Currency Pair Order](06submit_order)<br>
 * [current transaction](13Current_deal)<br>
