@@ -8,25 +8,25 @@
 
 * Stitching parameters:
 
-  | Name | Type | Requirements | Description |
-  | :--- | :--- | :--- | :--- |
-  |${path}|String Type|Non-Fixed|Currency Pair Name (ETH_BTC)|
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
+  |${path}|String Type|Non-Fixed|Currency Pair Name (ETH_BTC)|
 
 * Request parameters:
 
-  | Name | Type | Requirements | Description |
-  | :--- | :--- | :--- | :--- |
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
 
 * Return value description:
 
-  | Name | Type | Description |
-  | :--- | :--- | :--- |
-  |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |AssetBalance|Bigdecimal type of decimal value|quantity|
-  |AssetFrozon|Bigdecimal type decimal value|freeze quantity|
-  |name|string|currency name|
+  | name | type | description |
+  | :--- | :--- | :--- |
+  |success|Boolean|Request success or not|
+  |ret|string|corresponding code|
+  |msg| string | prompt information|
+  |AssetBalance|Bigdecimal type of decimal value|quantity|
+  |AssetFrozon|Bigdecimal type decimal value|freeze quantity|
+  |name|string|currency name|
 
 * Example:
 
