@@ -10,8 +10,8 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |addressId|integer|non-fixed|wallet address ID|
-  |currencyId|Integer|Non-Fixed|Currency Pair Id|
+  |addressId|integer|yes|wallet address ID|
+  |currencyId|Integer|yes|Currency Pair Id|
 
 * Return value description:
 
