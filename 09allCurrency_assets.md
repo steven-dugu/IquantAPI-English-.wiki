@@ -16,30 +16,30 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | success| Boolean | Request success or failure |
-  | ret| string | response code |
-  | msg| string | prompt information |
+  | ret| String | response code |
+  | msg| String | prompt information |
   | confirmBlockCount | Number | Verify Block Quantity |
-  |currencyAllMoney|Bigdecimal type of decimal value|total market value|
-  |currencyAllNum|Bigdecimal type of decimal value|Total number of coins|
+  |currencyAllMoney|Bigdecimal|total market value|
+  |currencyAllNum|Bigdecimal|Total number of coins|
   |currencyDigitNum|Number|Number intercepts several decimal places|
-  |currencyUrl|string|link address of this currency|
-  |marketFlag|integer|whether it is market 1 is 0 no|
-  |marketId|integer||
-  |marketLogo|integer|currency icon|
-  |marketName|string|currency English logo|
+  |currencyUrl|String|link address of this currency|
+  |marketFlag|Integer|whether it is market 1 is 0 no|
+  |marketId|Integer||
+  |marketLogo|Integer|currency icon|
+  |marketName|String|currency English logo|
   |marketStatus|Integer|Opening the coin|
-  |marketSymbol|string||
-  |maxWithdraw|Bigdecimal type of decimal value||
-  |minChange|Bigdecimal type decimal value||
-  |minNum|Bigdecimal type of decimal value||
-  |order|integer||
-  |rootFlag|integer||
+  |marketSymbol|String||
+  |maxWithdraw|Bigdecimal ||
+  |minChange|Bigdecimal ||
+  |minNum|Bigdecimal ||
+  |order|Integer||
+  |rootFlag|Integer||
   |rootInterface|String|Bottom interface|
   |rootWalletId|String|root wallet ID|
-  |rootWalletSite|string|root wallet address|
-  |rpcPwd|string|rpc password|
-  |rpcUrl|string|rpc path|
-  |rpcUser|string|rpc account (username)|
+  |rootWalletSite|String|root wallet address|
+  |rpcPwd|String|rpc password|
+  |rpcUrl|String|rpc path|
+  |rpcUser|String|rpc account (username)|
 
 * Example:
 
