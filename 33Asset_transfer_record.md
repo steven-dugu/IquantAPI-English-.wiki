@@ -12,7 +12,7 @@
   | :--- | :--- | :--- | :--- |
   |page|Integer|no|Pages|
   |size|Integer|no|How many data per page|
-  |fromAccount|integer|yes|transfer asset type (1-wallet, 2-coin, 3-C2C)|
+  |fromAccount|Integer|yes|transfer asset type (1-wallet, 2-coin, 3-C2C)|
   |toAccount|Integer|yes|Transfer asset type (1-wallet, 2-coin, 3-C2C)|
 
 * Return value description:
@@ -20,22 +20,22 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |pageNumber|integer|current page count|
-  |pageSize|integer|number per page|
-  |startIndex|integer|start index|
+  |ret|String|corresponding code|
+  |msg| String| prompt information|
+  |pageNumber|Integer|current page count|
+  |pageSize|Integer|number per page|
+  |startIndex|Integer|start index|
   |totalPage|Integer|Total Pages|
-  |totalCount|integer|total number of records|
+  |totalCount|Integer|total number of records|
   |navigatePages|Integer|Navigation Page Numbers|
   |navigatepageNums|Array|All Navigation Page Numbers|
-  |addTime|13-bit timestamp|add time|
-  |num|integer|quantity|
-  |from|integer|1-wallet, 2-coin, 3-C2C|
-  |id|integer|transfer number ID|
+  |addTime|Long|add time|
+  |num|Integer|quantity|
+  |from|Integer|1-wallet, 2-coin, 3-C2C|
+  |id|Integer|transfer number ID|
   |to|Integer|Go to that wallet 1-wallet, 2-coin, 3-C2C|
   |currencyId|Integer|Currency ID|
-  |userId|integer|user ID|
+  |userId|Integer|user ID|
 
 * Example:
 
