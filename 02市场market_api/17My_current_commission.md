@@ -10,31 +10,31 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |start|integer|no|page load,The default value is 0|
+  |start|Integer|no|page load,The default value is 0|
   |limit|Integer|no|How many data per pageThe default value is 10|
-  |currencyId|integer|no|pass the corresponding currencyId (currency pair Id) according to user requirements,The default value is 0|
+  |currencyId|Integer|no|pass the corresponding currencyId (currency pair Id) according to user requirements,The default value is 0|
 
 * Return value description:
 
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |pageNumber|integer|current page count|
-  |pageSize|integer|number per page|
-  |startIndex|integer|start index|
+  |ret|String|corresponding code|
+  |msg| String| prompt information|
+  |pageNumber|Integer|current page count|
+  |pageSize|Integer|number per page|
+  |startIndex|Integer|start index|
   |totalPage|Integer|Total Pages|
-  |totalCount|integer|total number of records|
+  |totalCount|Integer|total number of records|
   |closing|String|Bid rate|
-  |addTime|13 bit timestamp|delegation time|
-  |orderId|integer|order number|
-  |price|Bigdecimal type of decimal value|price|
-  |num|string|quantity|
+  |addTime|Long|delegation time|
+  |orderId|Integer|order number|
+  |price|Bigdecimal |price|
+  |num|String|quantity|
   |pairNames|String|Delegated currency pair name|
-  |type|string|delegation type (buy) |
-  |currencyId|integer|trusted currency pair ID|
-  |pairName|string|trusted currency pair name|
+  |type|String|delegation type (buy) |
+  |currencyId|Integer|trusted currency pair ID|
+  |pairName|String|trusted currency pair name|
   |navigatePages|Integer|Navigation Page Numbers|
   |navigatepageNums|Array|All Navigation Page Numbers|
 
