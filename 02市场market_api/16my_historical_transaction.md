@@ -26,12 +26,12 @@
   |startIndex|Integer|start index|
   |totalPage|Integer|Total Pages|
   |totalCount|Integer|total number of records|
-  |price|Bigdecimal |price|
-  |num|Bigdecimal |quantity|
-  |fee|Bigdecimal |handling fee|
+  |price|String|price|
+  |num|String|quantity|
+  |fee|String|handling fee|
   |type|String|type buy (buy) sell (sell)|
   |pairName|String|currency pair name|
-  |turnover|Bigdecimal |transaction amount|
+  |turnover|String|transaction amount|
   |tradeId|Integer|OrderId|
   |nowTime|Long|transaction time|
 
