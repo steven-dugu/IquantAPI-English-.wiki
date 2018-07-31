@@ -20,7 +20,7 @@
   |msg| String| prompt information|
   |latestPrice|String|Latest transaction price|
   |change24Hour|String| 24H up and down |
-  |low24Hour|String|24H minimum|
+  |low24Hour|String|24H minimum|
   |buyFee|String|Buy entry fee|
   |minBuyFee|String|minimum purchase fee|
   |latestPriceUSD|String|Dollar latest price|
