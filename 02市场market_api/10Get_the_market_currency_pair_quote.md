@@ -10,7 +10,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  | currencyId| Number | Non-fixed | Pass the corresponding currencyId based on user requirements |
+  | currencyId| Number | yes | Pass the corresponding currencyId based on user requirements |
 
 * Return value description:
 
