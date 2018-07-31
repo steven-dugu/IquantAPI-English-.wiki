@@ -10,7 +10,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  | currencyId|Integer|Non-fixed|Currency Id|
+  | currencyId|Integer|yes|Currency Id|
 
 * Return value description:
 
