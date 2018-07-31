@@ -10,10 +10,10 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |symbol|string|non-fixed|currency pair name|
-  |resolution|integer|non-fixed|parameters in minutes (for example: timeline: 60 15 minutes line: 15)|
-  |from |10-bit timestamp|non-fixed|start time|
-  |to |10-bit timestamp|non-fixed|end time|
+  |symbol|string|yes|currency pair name|
+  |resolution|integer|yes|parameters in minutes (for example: timeline: 60 15 minutes line: 15)|
+  |from |10-bit timestamp|yes|start time|
+  |to |10-bit timestamp|yes|end time|
 
 * Return value description:
 
