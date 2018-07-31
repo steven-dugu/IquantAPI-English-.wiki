@@ -1,4 +1,4 @@
-#Commission record
+# entrustedRecord
 
 * Request Description: Get real-time data of my delegate record
 
