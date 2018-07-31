@@ -16,9 +16,9 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | success| Boolean | Request success or failure |
-  | ret| string | corresponding code |
-  | msg| string | prompt information |
-  | data| An array of string types | Get the data of the currency pairs in the market table |
+  | ret| String | corresponding code |
+  | msg| String | prompt information |
+  | data| Array | Get the data of the currency pairs in the market table |
 
 * Example:
 
