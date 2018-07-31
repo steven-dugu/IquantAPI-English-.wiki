@@ -1,4 +1,4 @@
-#Coin
+# WithdrawAsset
 
 * Request Description: To withdraw coins
 
