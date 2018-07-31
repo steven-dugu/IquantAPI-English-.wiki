@@ -10,7 +10,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |${path}|String Type|Non-Fixed|Currency Pair Name (ETH_BTC)|
+  |${path}|String |Non-Fixed|Currency Pair Name (ETH_BTC)|
 
 * Request parameters:
 
@@ -22,11 +22,11 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |AssetBalance|Bigdecimal type of decimal value|quantity|
-  |AssetFrozon|Bigdecimal type decimal value|freeze quantity|
-  |name|string|currency name|
+  |ret|String|corresponding code|
+  |msg| String| prompt information|
+  |AssetBalance|Bigdecimal |quantity|
+  |AssetFrozon|Bigdecimal |freeze quantity|
+  |name|String|currency name|
 
 * Example:
 
