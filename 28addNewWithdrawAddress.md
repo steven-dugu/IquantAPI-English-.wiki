@@ -1,4 +1,4 @@
-# Increase the coin address
+# AddNewWithdrawAddress
 
 * Request Description: Increase the coin address
 
