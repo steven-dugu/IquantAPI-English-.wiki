@@ -17,9 +17,9 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | success| Boolean | Request success or failure |
-  | ret| string | corresponding code |
-  | msg| string | prompt information |
-  | num| Bigdecimal| Quantity |
+  | ret| String | corresponding code |
+  | msg| String | prompt information |
+  | num| String | Quantity |
   |chongzhiUrl|String|Recharge URL|
   |logo|String|logo|
   |currencyId|Integer|Currency ID|
