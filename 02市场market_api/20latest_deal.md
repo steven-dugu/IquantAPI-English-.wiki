@@ -17,13 +17,13 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | success | Boolean | Request success or failure |
-  | ret | string | response code |
+  | ret | String | response code |
   | msg | String | Tips |
-  |addTime|string|transaction time|
-  |money|Bigdecimal type of decimal value|amount|
-  |price|Bigdecimal type of decimal value|price|
-  |num|Bigdecimal type of decimal value|quantity|
-  |type|string|type buy (buy) sell (sell)|
+  |addTime|String |transaction time|
+  |money|Bigdecimal |amount|
+  |price|Bigdecimal |price|
+  |num|Bigdecimal |quantity|
+  |type|String |type buy (buy) sell (sell)|
 
   * Example:
 
