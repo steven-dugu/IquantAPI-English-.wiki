@@ -1,4 +1,4 @@
-# Get the market currency pair quote
+# currencyQuote
 
 * Request Description: Get the real-time information of the market currency pair quotes. Before calling the market currency, you need to access the currency in the market table to obtain the currencyId (currency pair ID).
 
