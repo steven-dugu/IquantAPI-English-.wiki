@@ -1,4 +1,4 @@
-# Get the currency pair in the market table (obtain the market table)
+# market_list
 
 * Request Description: Get market table data in real time
 
