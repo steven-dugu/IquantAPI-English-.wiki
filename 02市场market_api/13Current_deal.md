@@ -10,7 +10,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |${path}|String Type|Non-Fixed|Currency Pair Name (ETH_BTC)|
+  |${path}|String Type|yes|Currency Pair Name (ETH_BTC)|
 
 * Request parameters:
 
