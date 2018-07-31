@@ -19,16 +19,16 @@
   |success|Boolean|Request success or not|
   |ret|String|corresponding code|
   |msg| String | prompt information|
-  |latestPrice|Bigdecimal |Latest transaction price|
-  |change24Hour|Bigdecimal | 24 hours up and down |
-  |high24Hour|Bigdecimal |highest price within 24 hours|
-  |low24Hour|Bigdecimal | Lowest price within 24 hours |
-  |volume24Hour|Bigdecimal |24 hours volume|
-  |currencyIdentity|Bigdecimal |currency pair name|
-  |latestPriceUSD|Bigdecimal | The latest price in USD within 24 hours |
+  |latestPrice|String |Latest transaction price|
+  |change24Hour|String | 24 hours up and down |
+  |high24Hour|String |highest price within 24 hours|
+  |low24Hour|String | Lowest price within 24 hours |
+  |volume24Hour|String |24 hours volume|
+  |currencyIdentity|String |currency pair name|
+  |latestPriceUSD|String | The latest price in USD within 24 hours |
   |currencyId|Integer|currency pair Id|
-  |volumeCoin24Hour|Bigdecimal |currency turnover within 24 hours|
-  |latestPriceCNY|Bigdecimal |The latest transaction price of RMB within 24 hours|
+  |volumeCoin24Hour|String |currency turnover within 24 hours|
+  |latestPriceCNY|String |The latest transaction price of RMB within 24 hours|
 
 * Example:
 
