@@ -19,30 +19,27 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 **Account API**
 * [Query login information](04get_login_information)<br>
 * [My Current Assets](14my_current_assets)<br>
-
-* [Iqt CurrencyUser Assets](08iqtCurrencyUser_assets)<br>
-* [SubmitOrder](06submit_order)<br>
-**Transaction API**
-* [MyOrder](12myOrders)<br>
-* [MyTrades](13myTrades)<br>
-
-* [Iqtex History Order List](15iqtexHistoryOrderList)<br>
-* [My Historical Transaction](16my_historical_transaction)<br>
-* [My current commission](17My_current_commission)<br>
-* [IqtexCancelOrder](19iqtexCancelOrder)<br>
-* [FindAccount Assets](21findAccount_assets)<br>
 * [User total assets](22User_total_assets)<br>
-
-* [Currency tradePair](24tradePair)<br>
+* [Iqt CurrencyUser Assets](08iqtCurrencyUser_assets)<br>
 * [wallet assets](25wallet_assets)<br>
 * [Deposit](26deposit)<br>
 * [HistoryFilling Assets](27historyFilling_assets)<br>
 * [AddNewWithdrawAddress](28addNewWithdrawAddress)<br>
 * [DeleteWithdrawAddress](29DeleteWithdrawAddress)<br>
 * [WithdrawAsset](30WithdrawAsset)<br>
-* [Tick Record](31Tick_record)<br>
 * [Asset Transger](32Asset_transfer)<br>
 * [Asset Transfer Record](33Asset_transfer_record)<br>
+* [FindAccount Assets](21findAccount_assets)<br>
+**Transaction API**
+* [Currency tradePair](24tradePair)<br>
+* [SubmitOrder](06submit_order)<br>
+* [MyTrades](13myTrades)<br>
+* [MyOrder](12myOrders)<br>
+* [Iqtex History Order List](15iqtexHistoryOrderList)<br>
+* [My Historical Transaction](16my_historical_transaction)<br>
+* [My current commission](17My_current_commission)<br>
+* [IqtexCancelOrder](19iqtexCancelOrder)<br>
+* [Tick Record](31Tick_record)<br>
 ***
 
 If you have any problems using the API, please contact us at https://api.5iquant.org or https://ex.5iquant.org
