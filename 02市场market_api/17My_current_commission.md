@@ -10,9 +10,9 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |start|integer|non-fixed|page load|
-  |limit|Integer|Non-fixed|How many data per page|
-  |currencyId|integer|non-fixed|pass the corresponding currencyId (currency pair Id) according to user requirements|
+  |start|integer|no|page load,The default value is 0|
+  |limit|Integer|no|How many data per pageThe default value is 10|
+  |currencyId|integer|no|pass the corresponding currencyId (currency pair Id) according to user requirements,The default value is 0|
 
 * Return value description:
 
