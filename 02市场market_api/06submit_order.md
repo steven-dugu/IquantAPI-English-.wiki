@@ -10,10 +10,10 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  | price|string|non-fixed| transaction price|
-  | num|string|non-fixed| number of transactions|、
-  | type|string|non-fixed | transaction type buy (buy) sell (sell)|
-  | currencyId|integer|non-fixed|currency ID|
+  | price|string|yes| transaction price|
+  | num|string|yes| number of transactions|、
+  | type|string|yes | transaction type buy (buy) sell (sell)|
+  | currencyId|integer|yes|currency ID|
 
 * Return value description:
 
