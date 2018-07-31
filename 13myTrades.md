@@ -10,7 +10,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |${path}|String Type|yes|Currency Pair Name (ETH_BTC)|
+  |${path}|String|yes|Currency Pair Name (ETH_BTC)|
 
 * Request parameters:
 
@@ -22,14 +22,14 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |addTime|string|transaction time|
-  |money|Bigdecimal type of decimal value|amount|
-  |price|Bigdecimal type of decimal value|price|
-  |num|Bigdecimal type of decimal value|quantity|
-  |type|string|delegation type (buy) |
-  |pairName|string|currency pair|
+  |ret|String|corresponding code|
+  |msg| String| prompt information|
+  |addTime|String|transaction time|
+  |money|Bigdecimal |amount|
+  |price|Bigdecimal |price|
+  |num|Bigdecimal |quantity|
+  |type|String|delegation type (buy) |
+  |pairName|String|currency pair|
 
   *Example:
 
