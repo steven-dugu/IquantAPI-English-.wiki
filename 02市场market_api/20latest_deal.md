@@ -10,7 +10,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  | ${path}| String | Non-Fixed | Currency Pair Name (ETH_BTC) |
+  | ${path}| String | yes | Currency Pair Name (ETH_BTC) |
 
 * Return value description:
 
