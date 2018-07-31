@@ -12,8 +12,8 @@
   | :--- | :--- | :--- | :--- |
   |address|String|yes|coin address|
   |currencyId|Integer|yes|Currency Pair Id|
-  |num|Bigdecimal |yes|amount|
-  |actualNum|Bigdecimal |yes|actual amount|
+  |num|String|yes|amount|
+  |actualNum|String|yes|actual amount|
 
 * Return value description:
 
