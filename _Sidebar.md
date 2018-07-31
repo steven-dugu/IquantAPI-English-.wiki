@@ -8,38 +8,40 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [Code Error Description](02_Return_Code_error_description)<br>
 * [Common Parameter Description](03public_parameter)<br>
 **Market API**
-* [Get the currency pair in the market table](11get_the_currency_pair_in_the_market_table)<br>
-* [Get Market Currency Information](09Currency_information)<br>
-* [Get market currency quote information](18Quote_information)<br>
-* [Get Market Currency Pair Quote](10Get_the_market_currency_pair_quote)<br>
-* [Get the latest transaction data](20latest_deal)<br>
-* [Get K-line data](05Get_K_line_graph_data)<br>
-* [Delegation Record](07Commission_record)<br>
+* [Currency Quote](10currencyQuote)<br>
+* [All Currency Assets](09allCurrency_assets)<br>
+* [SubmitOrder](06submit_order)<br>
+* [EntrustedRecord](07entrustedRecord)<br>
+* [Iqt CurrencyUser Assets](08iqtCurrencyUser_assets)<br>
+* [All Currency Assets](09allCurrency_assets)<br>
+* [Acquire K-Line Data](05market_history)<br>
 **Account API**
 * [Query login information](04get_login_information)<br>
 **Transaction API**
-* [Currency Pair Query Order Limit](24Currency_pair_query_order_restriction)<br>
-* [Currency Pair Order](06submit_order)<br>
-* [current transaction](13Current_deal)<br>
-* [My historical transaction](16my_historical_transaction)<br>
-* [current assets](14current_assets)<br>
-* [current commission](12Current_commission)<br>
+* [Market List](11market_list)<br>
+* [MyOrder](12myOrders)<br>
+* [MyTrades](13myTrades)<br>
+* [My Current Assets](14my_current_assets)<br>
+* [Iqtex History Order List](15iqtexHistoryOrderList)<br>
+* [My Historical Transaction](16my_historical_transaction)<br>
 * [My History Entrustment](15My_history_commission)<br>
 * [My current commission](17My_current_commission)<br>
-* [Cancel current order](19Withdrawal)<br>
-* [Currency Assets](22User_total_assets)<br>
-* [Query all accounts of users](21Query_all_accounts_of_users)<br>
-* [User Total Assets](22User_total_assets)<br>
-* [Optional Information](23Optional_information)<br>
+* [Quote information](18Quote_information)<br>
+* [IqtexCancelOrder](19iqtexCancelOrder)<br>
+* [Latest Deal](20latest_deal)<br>
+* [FindAccount Assets](21findAccount_assets)<br>
+* [User total assets](22User_total_assets)<br>
+* [Optional information](23Optional_information)<br>
+* [Currency tradePair](24tradePair)<br>
 * [wallet assets](25wallet_assets)<br>
-* [charged coins](26Coin)<br>
-* [Charming history](27Currency_history)<br>
-* [Add coin address](28Increase_the_coin_address)<br>
-* [Delete the coin address](29Delete_the_coin_address)<br>
-* [Treaty](30提币)<br>
-* [Tick money record](31Tick_record)<br>
-* [Asset Transfer](32Asset_transfer)<br>
-* [asset transfer record](33Asset_transfer_record)<br>
+* [Deposit](26deposit)<br>
+* [HistoryFilling Assets](27historyFilling_assets)<br>
+* [AddNewWithdrawAddress](28addNewWithdrawAddress)<br>
+* [DeleteWithdrawAddress](29DeleteWithdrawAddress)<br>
+* [WithdrawAsset](30WithdrawAsset)<br>
+* [Tick Record](31Tick_record)<br>
+* [Asset Transger](32Asset_transfer)<br>
+* [Asset Transfer Record](33Asset_transfer_record)<br>
 ***
 
 If you have any problems using the API, please contact us at https://api.5iquant.org or https://ex.5iquant.org
