@@ -25,9 +25,9 @@
   |ret|String|corresponding code|
   |msg| String| prompt information|
   |addTime|String|transaction time|
-  |money|Bigdecimal |amount|
-  |price|Bigdecimal |price|
-  |num|Bigdecimal |quantity|
+  |money|String|amount|
+  |price|String|price|
+  |num|String|quantity|
   |type|String|delegation type (buy) |
   |pairName|String|currency pair|
 
