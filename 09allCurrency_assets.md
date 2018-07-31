@@ -1,4 +1,4 @@
-# Currency information
+# allCurrency_assets
 
 * Request Description: Get currency information
 
