@@ -12,9 +12,7 @@
   | :---| :---| :---| :---|
   | start| number| no| page load,The default value is 0|
   | limit| number| no| How many data per page,The default value is 10|
-  | currencyId| number| no| pass the corresponding currencyId (currency pair Id) according to user requirements,The default value is 0
-***
-|
+  | currencyId| number| no| pass the corresponding currencyId (currency pair Id) according to user requirements,The default value is 0|
  
 * Return value description:
 
@@ -79,13 +77,3 @@
     }
   }
 ```
-
-***
-
-***
-
-***
-
-***
-
-***
