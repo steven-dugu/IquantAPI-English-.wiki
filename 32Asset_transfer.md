@@ -12,16 +12,16 @@
   | :--- | :--- | :--- | :--- |
   | from|Integer|Non-fixed | Transfer start wallet, value 1, 2, 3, 1 for my wallet assets, 2 for currency trading account assets, 3 for C2C trading account assets |
   | to|Integer|Non-Fixed|Transfer Termination Wallet, values ​​1, 2, 3, 1 for my wallet assets, 2 for currency trading account assets, 3 for C2C trading account assets |
-  | assetId|integer|non-fixed | ID of the transfer currency|
-  | num|integer|non-fixed|transfer quantity|
+  | assetId|Integer|non-fixed | ID of the transfer currency|
+  | num|Integer|non-fixed|transfer quantity|
 
 * Return value description:
 
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
+  |ret|String|corresponding code|
+  |msg| String | prompt information|
 
 * Example:
 
