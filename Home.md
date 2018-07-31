@@ -4,7 +4,7 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 
 
 ### Introduction to HTTP API
-* [API call description (** must read **)](01API_call_instruction)<br>
+* [API call description (must read)](01API_call_instruction)<br>
 * [Code Error Description](02_Return_Code_error_description)<br>
 * [Common Parameter Description](03public_parameter)<br>
 **Market API**
