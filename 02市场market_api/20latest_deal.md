@@ -20,9 +20,9 @@
   | ret | String | response code |
   | msg | String | Tips |
   |addTime|String |transaction time|
-  |money|Bigdecimal |amount|
-  |price|Bigdecimal |price|
-  |num|Bigdecimal |quantity|
+  |money|String |amount|
+  |price|String |price|
+  |num|String |quantity|
   |type|String |type buy (buy) sell (sell)|
 
   * Example:
