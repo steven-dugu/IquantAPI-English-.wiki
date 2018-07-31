@@ -10,18 +10,18 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |address|string|yes|coin address|
+  |address|String|yes|coin address|
   |currencyId|Integer|yes|Currency Pair Id|
-  |num|Bigdecimal type of decimal value|yes|amount|
-  |actualNum|Bigdecimal type of decimal value|yes|actual amount|
+  |num|Bigdecimal |yes|amount|
+  |actualNum|Bigdecimal |yes|actual amount|
 
 * Return value description:
 
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
+  |ret|String|corresponding code|
+  |msg| String | prompt information|
 
 * Example:
 
