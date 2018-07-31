@@ -18,14 +18,14 @@
   | success | Boolean | Request success or failure |
   | ret | String | response code |
   | msg | String | Tips |
-  |coin|object|coin asset|
-  |coinAssets|Bigdecimal |equivalent to BTC quantity|
-  |coinCNY|Bigdecimal |shared RMB assets|
-  |coinUSD|Bigdecimal |combined dollar assets|
+  |coin|Object|coin asset|
+  |coinAssets|String |equivalent to BTC quantity|
+  |coinCNY|String |shared RMB assets|
+  |coinUSD|String |combined dollar assets|
   |otc|Object|otc assets|
-  |otcAssets|Bigdecimal | equivalent BTC quantity|
+  |otcAssets|String | equivalent BTC quantity|
   |wallet|Objects | Wallet Assets |
-  |walletAssets|Bigdecimal | equivalent BTC quantity|
+  |walletAssets|String | equivalent BTC quantity|
 
 * Example:
 
