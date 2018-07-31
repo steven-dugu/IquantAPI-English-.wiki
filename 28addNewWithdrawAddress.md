@@ -10,8 +10,8 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |name|string|yes|address tag|
-  |address|string|yes|coin address|
+  |name|String|yes|address tag|
+  |address|String|yes|coin address|
   |currencyId|Integer|yes|Currency Pair Id|
 
 * Return value description:
@@ -19,8 +19,8 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
+  |ret|String|corresponding code|
+  |msg| String| prompt information|
 
 * Example:
 
