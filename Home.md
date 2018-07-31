@@ -13,7 +13,6 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [SubmitOrder](06submit_order)<br>
 * [EntrustedRecord](07entrustedRecord)<br>
 * [Iqt CurrencyUser Assets](08iqtCurrencyUser_assets)<br>
-* [All Currency Assets](09allCurrency_assets)<br>
 * [Acquire K-Line Data](05market_history)<br>
 * [Market List](11market_list)<br>
 * [Quote information](18Quote_information)<br>
@@ -25,7 +24,6 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [My Current Assets](14my_current_assets)<br>
 * [Iqtex History Order List](15iqtexHistoryOrderList)<br>
 * [My Historical Transaction](16my_historical_transaction)<br>
-* [My History Entrustment](15My_history_commission)<br>
 * [My current commission](17My_current_commission)<br>
 * [IqtexCancelOrder](19iqtexCancelOrder)<br>
 * [Latest Deal](20latest_deal)<br>
