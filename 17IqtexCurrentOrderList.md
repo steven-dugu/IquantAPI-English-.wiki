@@ -29,7 +29,7 @@
   |closing|String|Bid rate|
   |addTime|Long|delegation time|
   |orderId|Integer|order number|
-  |price|Bigdecimal |price|
+  |price|String|price|
   |num|String|quantity|
   |pairNames|String|Delegated currency pair name|
   |type|String|delegation type (buy) |
