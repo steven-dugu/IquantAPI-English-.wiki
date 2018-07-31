@@ -1,4 +1,4 @@
-# Delete the coin address
+# DeleteWithdrawAddress
 
 * Request Description: Delete the coin address
 
