@@ -16,10 +16,10 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |addressId|integer|bag address id|
-  |num|Bigdecimal type decimal value|Available amount|
+  |ret|String|corresponding code|
+  |msg| String | prompt information|
+  |addressId|Integer|bag address id|
+  |num|Bigdecimal |Available amount|
   |qianbaoAddress|String|Wallet Address|
   |qianbaoName|String|Wallet name|
   |usedQuota|String|Today's number of coins is equivalent to BTC|
