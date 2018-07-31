@@ -16,17 +16,17 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |CNY|Bigdecimal type of decimal value|total valuation equivalent to RMB|
-  |USD|Bigdecimal type of decimal value | Total valuation in US dollars |
-  |num|Bigdecimal type of decimal value|total valuation equivalent to BTC|
+  |ret|String|corresponding code|
+  |msg| String | prompt information|
+  |CNY|Bigdecimal |total valuation equivalent to RMB|
+  |USD|Bigdecimal | Total valuation in US dollars |
+  |num|Bigdecimal |total valuation equivalent to BTC|
   |aId|Integer|Currency Id|
   |assetId|Integer|Currency Pair Id|
-  |assetLogo|string|currency icon|
-  |assetName|string|currency name|
-  |frozenNum|Bigdecimal type decimal value|freeze number|
-  |num|Bigdecimal type of decimal value|quantity|
+  |assetLogo|String|currency icon|
+  |assetName|String|currency name|
+  |frozenNum|Bigdecimal |freeze number|
+  |num|Bigdecimal |quantity|
 
 * Example:
 
