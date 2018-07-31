@@ -10,9 +10,9 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |name|string|non-fixed|address tag|
-  |address|string|non-fixed|coin address|
-  |currencyId|Integer|Non-Fixed|Currency Pair Id|
+  |name|string|yes|address tag|
+  |address|string|yes|coin address|
+  |currencyId|Integer|yes|Currency Pair Id|
 
 * Return value description:
 
