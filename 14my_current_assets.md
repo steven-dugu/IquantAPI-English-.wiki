@@ -24,8 +24,8 @@
   |success|Boolean|Request success or not|
   |ret|String|corresponding code|
   |msg| String| prompt information|
-  |AssetBalance|Bigdecimal |quantity|
-  |AssetFrozon|Bigdecimal |freeze quantity|
+  |AssetBalance|String|quantity|
+  |AssetFrozon|String|freeze quantity|
   |name|String|currency name|
 
 * Example:
