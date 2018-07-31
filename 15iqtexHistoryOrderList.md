@@ -10,7 +10,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |start|number|non-fixed|page load|
+  |start|Number|non-fixed|page load|
   |limit|Number|Non-fixed|How many data per page|
   |currencyId|Number|Non-fixed|pass the corresponding currencyId (currency pair Id) according to user requirements|
 
@@ -19,23 +19,23 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |pageNumber|integer|current page count|
-  |pageSize|integer|number per page|
-  |startIndex|integer|start index|
+  |ret|String|corresponding code|
+  |msg| String| prompt information|
+  |pageNumber|Integer|current page count|
+  |pageSize|Integer|number per page|
+  |startIndex|Integer|start index|
   |totalPage|Integer|Total Pages|
-  |totalCount|integer|total number of records|
-  |closing|string|currency rate|
-  |addTime|13 bit timestamp|delegation time|
-  |orderId|integer|order number|
-  |price|Bigdecimal type of decimal value|price|
-  |num|string|quantity|
-  |tradeNum|Bigdecimal type of decimal value|Number of transactions |
+  |totalCount|Integer|total number of records|
+  |closing|String|currency rate|
+  |addTime|Long|delegation time|
+  |orderId|Integer|order number|
+  |price|Bigdecimal |price|
+  |num|String|quantity|
+  |tradeNum|Bigdecimal |Number of transactions |
   |pairNames|String|Delegated currency pair name|
-  |type|string|delegation type (buy) |
-  |currencyId|integer|trusted currency pair ID|
-  |pairName|string|trusted currency pair name|
+  |type|String|delegation type (buy) |
+  |currencyId|Integer|trusted currency pair ID|
+  |pairName|String|trusted currency pair name|
   |navigatePages|Integer|Navigation Page Numbers|
   |navigatepageNums|Array|All Navigation Page Numbers|
 
