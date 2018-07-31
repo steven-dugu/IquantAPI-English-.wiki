@@ -22,8 +22,8 @@
   |addTime|String |transaction time|
   |buyOrderList|Array|Buy|
   |sellOrderList|Array|Sell Order|
-  |price|Bigdecimal|price|
-  |num|Bigdecimal|quantity|
+  |price|String |price|
+  |num|String |quantity|
   |type|String |type buy (buy) sell (sell)|
 
 * Example:
