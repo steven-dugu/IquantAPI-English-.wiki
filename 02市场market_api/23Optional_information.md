@@ -18,21 +18,21 @@
   |success|Boolean|Request success or not|
   |ret|String|corresponding code|
   |msg| String| prompt information|
-  |latestPrice|Bigdecimal |Latest transaction price|
-  |change24Hour|Bigdecimal | 24H up and down |
-  |low24Hour|Bigdecimal |24H minimum|
-  |buyFee|Bigdecimal |Buy entry fee|
-  |minBuyFee|Bigdecimal |minimum purchase fee|
-  |latestPriceUSD|Bigdecimal |Dollar latest price|
-  |latestPriceCNY|Bigdecimal |RMB latest price|
+  |latestPrice|String|Latest transaction price|
+  |change24Hour|String| 24H up and down |
+  |low24Hour|String|24H minimum|
+  |buyFee|String|Buy entry fee|
+  |minBuyFee|String|minimum purchase fee|
+  |latestPriceUSD|String|Dollar latest price|
+  |latestPriceCNY|String|RMB latest price|
   |currencyNames|String|currency pairs apply|
-  |high24Hour|Bigdecimal |24H highest|
+  |high24Hour|String|24H highest|
   |currencyName|String|currency pair|
-  |volume24Hour|Bigdecimal |24H volume|
-  |minSellFee|Bigdecimal |minimum sell fee|
+  |volume24Hour|String|24H volume|
+  |minSellFee|String|minimum sell fee|
   |currencyId|Integer|currency pair ID|
-  |sellFee|Bigdecimal |selling fee|
-  |volumeCoin24Hour|Bigdecimal |24H currency turnover|
+  |sellFee|String|selling fee|
+  |volumeCoin24Hour|String|24H currency turnover|
 
 * Example:
 
