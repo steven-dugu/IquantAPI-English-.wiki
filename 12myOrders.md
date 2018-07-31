@@ -25,9 +25,9 @@
   |ret|String|corresponding code|
   |msg| String| prompt information|
   |orderId|Integer|order number|
-  |price|Bigdecimal |price|
-  |num|Bigdecimal |quantity|
-  |tradeNum|Bigdecimal |Number of transactions |
+  |price|String|price|
+  |num|String|quantity|
+  |tradeNum|String|Number of transactions |
   |type|String|delegation type (buy) |
 
 * Example:
