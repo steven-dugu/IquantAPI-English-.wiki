@@ -18,14 +18,14 @@
   |success|Boolean|Request success or not|
   |ret|String|corresponding code|
   |msg| String| prompt information|
-  |CNY|Bigdecimal |total valuation equivalent to RMB|
-  |USD|Bigdecimal | Total valuation in US dollars |
-  |num|Bigdecimal |total valuation equivalent to BTC|
+  |CNY|String|total valuation equivalent to RMB|
+  |USD|String| Total valuation in US dollars |
+  |num|String|total valuation equivalent to BTC|
   |assetId|Integer|Currency Pair Id|
   |assetLogo|String|currency icon|
   |assetName|String|currency name|
-  |frozenNum|Bigdecimal |freeze number|
-  |num|Bigdecimal |quantity|
+  |frozenNum|String|freeze number|
+  |num|String|quantity|
 
 * Example:
 
