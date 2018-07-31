@@ -1,4 +1,4 @@
-# Current deal
+# myTrades
 
 * Request Description: Get current transaction real-time data
 
