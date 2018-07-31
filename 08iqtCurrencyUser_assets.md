@@ -1,4 +1,4 @@
-#Coin asset
+# iqtCurrencyUser_assets
 
 * Request Description: Get currency assets
 
