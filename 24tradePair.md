@@ -19,8 +19,8 @@
   | success| Boolean |Request success or not|
   | ret| String | corresponding code |
   | msg| String | prompt information|
-  |minTradeNum|Bigdecimal |minimum order quantity|
-  |minTradeCap|Bigdecimal |minimum order amount|
+  |minTradeNum|String |minimum order quantity|
+  |minTradeCap|String |minimum order amount|
   |currencyDigitalNum|Integer|order maximum number of decimal places|
 
 * Example:
