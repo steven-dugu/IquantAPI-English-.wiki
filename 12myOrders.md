@@ -22,13 +22,13 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |orderId|integer|order number|
-  |price|Bigdecimal type of decimal value|price|
-  |num|Bigdecimal type of decimal value|quantity|
-  |tradeNum|Bigdecimal type of decimal value|Number of transactions |
-  |type|string|delegation type (buy) |
+  |ret|String|corresponding code|
+  |msg| String| prompt information|
+  |orderId|Integer|order number|
+  |price|Bigdecimal |price|
+  |num|Bigdecimal |quantity|
+  |tradeNum|Bigdecimal |Number of transactions |
+  |type|String|delegation type (buy) |
 
 * Example:
 
