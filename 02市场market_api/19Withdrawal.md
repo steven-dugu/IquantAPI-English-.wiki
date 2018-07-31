@@ -10,7 +10,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |orderId|integer|non-fixed|order number of order to be revoked|
+  |orderId|integer|yes|order number of order to be revoked|
 
 * Return value description:
 
