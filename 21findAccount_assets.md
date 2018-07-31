@@ -16,18 +16,18 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | success | Boolean | Request success or failure |
-  | ret | string | response code |
+  | ret | String | response code |
   | msg | String | Tips |
-  |accountBranchName|string|branch name|
+  |accountBranchName|String |branch name|
   |accountName|String|Bank / WeChat / Alipay|
   |accountNumber|String|Bank Card Number / Micro Signal / Alipay Account |
   |accountType|Integer|Account Type 1 - Bank Card, 2 - Alipay, 3- WeChat |
-  |id|integer||
+  |id|Integer||
   |qrUrl|String|WeChat/Alipa Collection Code|
-  |status|integer||
-  |updateTime|13-bit timestamp||
-  |userId|integer|userId|
-  |userName|string|user name|
+  |status|Integer||
+  |updateTime|Long||
+  |userId|Integer|userId|
+  |userName|String|user name|
 
 * Example:
 
