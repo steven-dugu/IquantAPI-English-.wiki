@@ -1,4 +1,4 @@
-#Coin
+# Deposit
 
 * Request Description: Coin
 
