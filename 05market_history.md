@@ -11,7 +11,7 @@
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   |symbol|String|yes|currency pair name|
-  |resolution|Snteger|yes|parameters in minutes (for example: timeline: 60 15 minutes line: 15)|
+  |resolution|Integer|yes|parameters in minutes (for example: timeline: 60 15 minutes line: 15)|
   |from |Long|yes|start time|
   |to |Long|yes|end time|
 
