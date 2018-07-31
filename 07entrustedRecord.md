@@ -17,14 +17,14 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | success| Boolean | Request success or failure|
-  | ret| string | corresponding code|
-  | msg| string | prompt information|
-  |addTime|string|transaction time|
+  | ret| String | corresponding code|
+  | msg| String | prompt information|
+  |addTime|String |transaction time|
   |buyOrderList|Array|Buy|
   |sellOrderList|Array|Sell Order|
   |price|Bigdecimal|price|
   |num|Bigdecimal|quantity|
-  |type|string|type buy (buy) sell (sell)|
+  |type|String |type buy (buy) sell (sell)|
 
 * Example:
 
