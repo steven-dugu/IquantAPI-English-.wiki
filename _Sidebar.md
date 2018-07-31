@@ -10,26 +10,29 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 **Market API**
 * [Market List](11market_list)<br>
 * [Latest Deal](20latest_deal)<br>
-* [Currency Quote](10currencyQuote)<br>
-* [All Currency Assets](09allCurrency_assets)<br>
-* [SubmitOrder](06submit_order)<br>
-* [EntrustedRecord](07entrustedRecord)<br>
-* [Iqt CurrencyUser Assets](08iqtCurrencyUser_assets)<br>
 * [Acquire K-Line Data](05market_history)<br>
+* [EntrustedRecord](07entrustedRecord)<br>
+* [Optional information](23Optional_information)<br>
+* [All Currency Assets](09allCurrency_assets)<br>
 * [Quote information](18Quote_information)<br>
+* [Currency Quote](10currencyQuote)<br>
 **Account API**
 * [Query login information](04get_login_information)<br>
+* [My Current Assets](14my_current_assets)<br>
+
+* [Iqt CurrencyUser Assets](08iqtCurrencyUser_assets)<br>
+* [SubmitOrder](06submit_order)<br>
 **Transaction API**
 * [MyOrder](12myOrders)<br>
 * [MyTrades](13myTrades)<br>
-* [My Current Assets](14my_current_assets)<br>
+
 * [Iqtex History Order List](15iqtexHistoryOrderList)<br>
 * [My Historical Transaction](16my_historical_transaction)<br>
 * [My current commission](17My_current_commission)<br>
 * [IqtexCancelOrder](19iqtexCancelOrder)<br>
 * [FindAccount Assets](21findAccount_assets)<br>
 * [User total assets](22User_total_assets)<br>
-* [Optional information](23Optional_information)<br>
+
 * [Currency tradePair](24tradePair)<br>
 * [wallet assets](25wallet_assets)<br>
 * [Deposit](26deposit)<br>
