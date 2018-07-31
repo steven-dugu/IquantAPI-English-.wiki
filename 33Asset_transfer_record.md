@@ -10,10 +10,10 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |page|Integer|Non-fixed|Pages|
-  |size|Integer|Non-fixed|How many data per page|
-  |fromAccount|integer|non-fixed|transfer asset type (1-wallet, 2-coin, 3-C2C)|
-  |toAccount|Integer|Non-fixed|Transfer asset type (1-wallet, 2-coin, 3-C2C)|
+  |page|Integer|no|Pages|
+  |size|Integer|no|How many data per page|
+  |fromAccount|integer|yes|transfer asset type (1-wallet, 2-coin, 3-C2C)|
+  |toAccount|Integer|yes|Transfer asset type (1-wallet, 2-coin, 3-C2C)|
 
 * Return value description:
 
