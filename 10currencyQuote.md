@@ -17,18 +17,18 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |latestPrice|Bigdecimal type of decimal value|Latest transaction price|
-  |change24Hour|Bigdecimal type of decimal value | 24 hours up and down |
-  |high24Hour|Bigdecimal type decimal value|highest price within 24 hours|
-  |low24Hour|Bigdecimal type decimal value | Lowest price within 24 hours |
-  |volume24Hour|Bigdecimal type decimal value|24 hours volume|
-  |currencyIdentity|Bigdecimal type decimal value|currency pair name|
-  |latestPriceUSD|Bigdecimal type decimal value | The latest price in USD within 24 hours |
-  |currencyId|integer|currency pair Id|
-  |volumeCoin24Hour|Bigdecimal type decimal value|currency turnover within 24 hours|
-  |latestPriceCNY|Bigdecimal type of decimal value|The latest transaction price of RMB within 24 hours|
+  |ret|String|corresponding code|
+  |msg| String | prompt information|
+  |latestPrice|Bigdecimal |Latest transaction price|
+  |change24Hour|Bigdecimal | 24 hours up and down |
+  |high24Hour|Bigdecimal |highest price within 24 hours|
+  |low24Hour|Bigdecimal | Lowest price within 24 hours |
+  |volume24Hour|Bigdecimal |24 hours volume|
+  |currencyIdentity|Bigdecimal |currency pair name|
+  |latestPriceUSD|Bigdecimal | The latest price in USD within 24 hours |
+  |currencyId|Integer|currency pair Id|
+  |volumeCoin24Hour|Bigdecimal |currency turnover within 24 hours|
+  |latestPriceCNY|Bigdecimal |The latest transaction price of RMB within 24 hours|
 
 * Example:
 
