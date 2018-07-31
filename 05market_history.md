@@ -10,16 +10,16 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |symbol|string|yes|currency pair name|
-  |resolution|integer|yes|parameters in minutes (for example: timeline: 60 15 minutes line: 15)|
-  |from |10-bit timestamp|yes|start time|
-  |to |10-bit timestamp|yes|end time|
+  |symbol|String|yes|currency pair name|
+  |resolution|Snteger|yes|parameters in minutes (for example: timeline: 60 15 minutes line: 15)|
+  |from |Long|yes|start time|
+  |to |Long|yes|end time|
 
 * Return value description:
 
   | name | type | description |
   | :--- | :--- | :--- |
-  |s|string|expected value ok,error,no_data|
+  |s|String|expected value ok,error,no_data|
   |errmsg|String|Error Message Appears only when s=‘error’ |
   |seg|Array|Index 0 start time, index 1 is the end time, query is the K-line graph data of this time period|
   |t|Array|10-bit timestamp|
