@@ -19,8 +19,8 @@
   | ret| String | response code |
   | msg| String | prompt information |
   | confirmBlockCount | Number | Verify Block Quantity |
-  |currencyAllMoney|Bigdecimal|total market value|
-  |currencyAllNum|Bigdecimal|Total number of coins|
+  |currencyAllMoney|String |total market value|
+  |currencyAllNum|String |Total number of coins|
   |currencyDigitNum|Number|Number intercepts several decimal places|
   |currencyUrl|String|link address of this currency|
   |marketFlag|Integer|whether it is market 1 is 0 no|
@@ -29,9 +29,9 @@
   |marketName|String|currency English logo|
   |marketStatus|Integer|Opening the coin|
   |marketSymbol|String||
-  |maxWithdraw|Bigdecimal ||
-  |minChange|Bigdecimal ||
-  |minNum|Bigdecimal ||
+  |maxWithdraw|String ||
+  |minChange|String ||
+  |minNum|String ||
   |order|Integer||
   |rootFlag|Integer||
   |rootInterface|String|Bottom interface|
