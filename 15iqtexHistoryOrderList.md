@@ -29,9 +29,9 @@
   |closing|String|currency rate|
   |addTime|Long|delegation time|
   |orderId|Integer|order number|
-  |price|Bigdecimal |price|
+  |price|String|price|
   |num|String|quantity|
-  |tradeNum|Bigdecimal |Number of transactions |
+  |tradeNum|String|Number of transactions |
   |pairNames|String|Delegated currency pair name|
   |type|String|delegation type (buy) |
   |currencyId|Integer|trusted currency pair ID|
