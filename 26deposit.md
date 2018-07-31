@@ -19,9 +19,9 @@
   | success| Boolean | Request success or failure |
   | ret| string | corresponding code |
   | msg| string | prompt information |
-  | num| The decimal value of the Bigdecimal type | Quantity |
+  | num| Bigdecimal| Quantity |
   |chongzhiUrl|String|Recharge URL|
-  |logo|string|logo|
+  |logo|String|logo|
   |currencyId|Integer|Currency ID|
 
 * Example:
