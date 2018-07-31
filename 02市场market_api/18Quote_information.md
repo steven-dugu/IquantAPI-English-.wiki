@@ -16,24 +16,24 @@
   | name | type | description |
   | :--- | :--- | :--- |
   |success|Boolean|Request success or not|
-  |ret|string|corresponding code|
-  |msg| string | prompt information|
-  |name|string|currency name|
-  |latestPrice|Bigdecimal type of decimal value|Latest transaction price|
-  |change24Hour|Bigdecimal type of decimal value | 24H up and down |
-  |low24Hour|Bigdecimal type decimal value|24H minimum|
-  |buyFee|Bigdecimal type decimal value|Buy entry fee|
-  |minBuyFee|Bigdecimal type decimal value|minimum purchase fee|
-  |latestPriceUSD|Bigdecimal type decimal value|Dollar latest price|
-  |latestPriceCNY|Bigdecimal type decimal value|RMB latest price|
-  |currencyNames|string|currency pairs apply|
-  |high24Hour|Bigdecimal type decimal value|24H highest|
-  |currencyName|string|currency pair|
-  |volume24Hour|Bigdecimal type of decimal value|24H volume|
-  |minSellFee|Bigdecimal type decimal value|minimum sell fee|
-  |currencyId|integer|currency pair ID|
-  |sellFee|Bigdecimal type of decimal value|selling fee|
-  |volumeCoin24Hour|Bigdecimal type decimal value|24H currency turnover|
+  |ret|String|corresponding code|
+  |msg| String| prompt information|
+  |name|String|currency name|
+  |latestPrice|String|Latest transaction price|
+  |change24Hour|String| 24H up and down |
+  |low24Hour|String|24H minimum|
+  |buyFee|String|Buy entry fee|
+  |minBuyFee|String|minimum purchase fee|
+  |latestPriceUSD|String|Dollar latest price|
+  |latestPriceCNY|String|RMB latest price|
+  |currencyNames|String|currency pairs apply|
+  |high24Hour|String|24H highest|
+  |currencyName|String|currency pair|
+  |volume24Hour|String|24H volume|
+  |minSellFee|String|minimum sell fee|
+  |currencyId|Integer|currency pair ID|
+  |sellFee|String|selling fee|
+  |volumeCoin24Hour|String|24H currency turnover|
 
 * Example:
 
