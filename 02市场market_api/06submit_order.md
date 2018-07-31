@@ -10,10 +10,10 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  | price|string|yes| transaction price|
-  | num|string|yes| number of transactions|、
-  | type|string|yes | transaction type buy (buy) sell (sell)|
-  | currencyId|integer|yes|currency ID|
+  | price|String|yes| transaction price|
+  | num|String|yes| number of transactions|、
+  | type|String|yes | transaction type buy (buy) sell (sell)|
+  | currencyId|Integer|yes|currency ID|
 
 * Return value description:
 
