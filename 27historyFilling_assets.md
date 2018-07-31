@@ -17,19 +17,19 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | success| Boolean | Request success or failure |
-  | ret| string | corresponding code |
-  | msg| string | prompt information |
-  |pageNumber|integer|current page count|
-  |pageSize|integer|number per page|
-  |startIndex|integer|start index|
+  | ret| String | corresponding code |
+  | msg| String | prompt information |
+  |pageNumber|Integer|current page count|
+  |pageSize|Integer|number per page|
+  |startIndex|Integer|start index|
   |totalPage|Integer|Total Pages|
-  |totalCount|integer|total number of records|
-  |addTime|integer|time|
-  |num|integer|quantity|
-  |assetsName|string|currency name|
-  |txId|string|transaction hash|
-  |url|string|charge address|
-  |status|integer|status '0 is the node confirmation 1 is the coin-successful success 2 is the recharge 3-digit recharge success 4 auditing 5 coin-receiving',|
+  |totalCount|Integer|total number of records|
+  |addTime|Integer|time|
+  |num|Integer|quantity|
+  |assetsName|String|currency name|
+  |txId|String|transaction hash|
+  |url|String|charge address|
+  |status|Integer|status '0 is the node confirmation 1 is the coin-successful success 2 is the recharge 3-digit recharge success 4 auditing 5 coin-receiving',|
 
 * Example:
 
