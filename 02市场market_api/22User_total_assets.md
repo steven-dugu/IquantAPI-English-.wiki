@@ -16,16 +16,16 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | success | Boolean | Request success or failure |
-  | ret | string | response code |
+  | ret | String | response code |
   | msg | String | Tips |
   |coin|object|coin asset|
-  |coinAssets|Bigdecimal type of decimal value|equivalent to BTC quantity|
-  |coinCNY|Bigdecimal type of decimal value|shared RMB assets|
-  |coinUSD|Bigdecimal type of decimal value|combined dollar assets|
-  |otc|object|otc assets|
-  |otcAssets|Bigdecimal type of decimal value | equivalent BTC quantity|
+  |coinAssets|Bigdecimal |equivalent to BTC quantity|
+  |coinCNY|Bigdecimal |shared RMB assets|
+  |coinUSD|Bigdecimal |combined dollar assets|
+  |otc|Object|otc assets|
+  |otcAssets|Bigdecimal | equivalent BTC quantity|
   |wallet|Objects | Wallet Assets |
-  |walletAssets|Bigdecimal type of decimal value | equivalent BTC quantity|
+  |walletAssets|Bigdecimal | equivalent BTC quantity|
 
 * Example:
 
