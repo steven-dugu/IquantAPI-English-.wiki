@@ -1,4 +1,4 @@
-# Currency pair query order restriction
+# Currency tradePair
 
 * Request Description: Get the current currency pair query order limit real-time data
 
