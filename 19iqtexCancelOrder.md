@@ -28,10 +28,7 @@ POST https://api.5iquant.org/api/trade/iqtexCancelOrder
 #Request.Body
 {
    -- public parameters --
-   "currencyId": "83",
-   "num": "2",
-   "price": "200",
-   "type": "buy",
+   "orderId": "83",
 }
 ```
 ```
