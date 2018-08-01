@@ -40,4 +40,5 @@
      "minTradeCap":"0.00001",
      "currencyDigitalNum": 6
    }
+}
 ```
