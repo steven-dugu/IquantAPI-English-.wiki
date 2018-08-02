@@ -42,10 +42,7 @@
   POST https://api.5iquant.org/api/trade/iqtexHistoryTradeList
   #Request.Body
   {
-    -- public parameters --
-    "start": "1",
-    "limit": "10",
-    "currencyId": "83"
+    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyId=0&version=01
   }
 ```
 ```
@@ -60,20 +57,23 @@
     "startIndex": 0,
     "totalPage": 0,
     "totalCount": 0,
-    "data":[
+    "data":
     {
-        "price": "0.08",
-        "num": "0.097",
-        "fee": "1.552E-5",
-        "type": "buy",
-        "pairName": "ETH/BTC",
-        "turnover": "0.00776000",
-        "tradeId": 201902,
-        "nowTime": 1528957571344
-      }
-    ],
-    "navigatePages": 5,
-    "navigatepageNums":[]
-    }
+        "pageNumber": 1,
+		"pageSize": 10,
+		"startIndex": 0,
+		"totalPage": 1950,
+		"totalCount": 19497,
+		"data": [{
+			"price": "0.0000084",
+			"num": "0.9",
+			"fee": "0.00000002",
+			"type": "sell",
+			"pairName": "IQT/BTC",
+			"turnover": "0.00000756",
+			"nowTime": 1533095757621
+		}],
+		"navigatePages": 5,
+		"navigatepageNums": [1, 2, 3, 4, 5]
   }
 ```
