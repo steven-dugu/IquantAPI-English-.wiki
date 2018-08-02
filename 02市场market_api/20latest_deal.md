@@ -4,7 +4,7 @@
 
 * Request address: /api/trade/theLastDeal/${path}
 
-* Request Type: GET
+* Request Type: POST
 
 * Stitching parameters:
 
@@ -39,11 +39,11 @@
   "msg":"",
   "data":[
     {
-      "addTime": "12:19:00",
-      "money": "0.0000585",
-      "price": "1.5E-5",
-      "num": "3.9",
-      "type": "buy"
+       "addTime": "18:08:35",
+	"money": "0.536317",
+	"price": "1.536725",
+	"num": "0.349",
+	"type": "buy"
     }
   ]
 ```
