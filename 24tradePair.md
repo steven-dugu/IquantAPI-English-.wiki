@@ -4,13 +4,13 @@
 
 * Request address: /api/trade/tradePair/${path}
 
-* Request Type: GET
+* Request Type: POST
 
 * Stitching parameters:
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  | ${path}| String | yes | Currency Pair Name (ETH_BTC) |
+  | ${path}| String | yes | Currency Pair Name (ETH_BTC),Please refer to the currency pair in the market table. |
 
 * Return value description:
 
@@ -27,9 +27,9 @@
 
 ```
 # request
-   GET https://api.5iquant.org/api/trade/tradePair/${path}
-```
-```
+   POST https://api.5iquant.org/api/trade/tradePair/ETH_BTC
+## Request body:
+          Version=01
 # response
 {
    "success": true,
