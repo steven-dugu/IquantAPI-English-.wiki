@@ -4,7 +4,7 @@
 
 * Request address: /api/trade/entrustedRecord/${path}
 
-* Request Type: GET
+* Request Type: POST
 
 * Stitching parameters:
 
@@ -30,7 +30,7 @@
 
 ```
 # request
-  GET https://api.5iquant.org/api/trade/entrustedRecord/${path}
+  POST https://api.5iquant.org/api/trade/entrustedRecord/ETH_BTC
 ```
 ```
 # response
@@ -41,17 +41,17 @@
   "data":[
   "buyOrderList": [
       {
-        "price": "4.5E-6",
-        "num": "20.0",
-        "type": "buy"
-      }
-    ],
-    "sellOrderList": [
-      {
-        "price": "1.68E-5",
-        "num": "300.0",
-        "type": "sell"
-      }
-    ]
+	"price": "0.521743",
+	"num": "1.946",
+	"type": "buy"
+      }
+    ],
+    "sellOrderList": [
+      {
+        "price": "1.539656",
+	"num": "1.397",
+        "type": "sell"
+      }
+    ]
   ]
 ```
