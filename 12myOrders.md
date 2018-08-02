@@ -28,19 +28,17 @@
   |price|String|price|
   |num|String|quantity|
   |tradeNum|String|Number of transactions |
-  |type|String|delegation type (buy) |
+  |type|String|delegation type (sell/buy) |
 
 * Example:
 
 ```
 # request
-  POST https://api.5iquant.org/api/trade/myOrders/${path}
+  POST https://api.5iquant.org/api/trade/myOrders/ETH_BTC
   #Request.Body
   {
-    -- public parameters --
+    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&version=01
   }
-```
-```
 # response
 {
   "success": true,
@@ -48,11 +46,18 @@
   "msg": "Querywassuccessful",
   "data":[
     {
-      "num": "0.418",
-      "orderId": 903059,
-      "price": "0.258770",
-      "tradeNum": "0.0",
-      "type": "buy"
-    }
-      ]
+		"orderId": 623437,
+		"price": "0.325670",
+		"num": "1.287",
+		"tradeNum": "0.0",
+		"type": "buy"
+	}, {
+		"orderId": 623436,
+		"price": "1.968134",
+		"num": "1.936",
+		"tradeNum": "0.0",
+		"type": "sell"
+	}
+      ]
+}
 ```
