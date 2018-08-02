@@ -29,7 +29,7 @@
 
 ```
 # request
-  GET https://api.5iquant.org/api/trade/theLastDeal/${path}
+  POST https://api.5iquant.org/api/trade/theLastDeal/ETH_BTC
 ```
 ```
 # response
