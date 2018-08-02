@@ -6,11 +6,11 @@
 
 3. Access the root URL: https://api.5iquant.org
 
-4. Personal information API, transaction API, and asset API related interfaces require login information. The login information data is placed in the public parameter of the HTTP request, and the authorization is the signature result string. Market API related interfaces do not need to obtain login information.
+4. Personal information API, transaction API, and asset API related interfaces require login information. The login information data is placed in the public parameter of the HTTP request, and the authorization is the signature result string. 
 
 5. Must declare the request header information: Accept-Language: en (English) or zh (Chinese)
 
-6. Access to the market API requires a public request to carry a public request parameter. See the Public Parameters API for details.
+6. Access to the market API requires a public request to carry a public request parameter. See the public parameter API and the corresponding API for details.
 
 7. Request submission frequency: 20 times per IP per IP (for transaction and account API); no restrictions on market API**
 
