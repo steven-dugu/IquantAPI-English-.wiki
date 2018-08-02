@@ -11,9 +11,9 @@
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   |symbol|String|yes|currency pair name|
-  |resolution|Integer|yes|parameters in minutes (for example: timeline: 60 15 minutes line: 15)|
-  |from |Long|yes|start time|
-  |to |Long|yes|end time|
+  |resolution|Integer|yes|parameters in minutes (for example: 5-5 minutes, 15-15 minutes, 30-30 minutes, 60-1 hours, 1 day - 1440)|
+  |from |String|yes|start time|
+  |to |Stirng|yes|end time|
 
 * Return value description:
 
