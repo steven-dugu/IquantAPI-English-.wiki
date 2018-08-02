@@ -12,25 +12,9 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [Latest Deal](20latest_deal)<br>
 * [Acquire K-Line Data](05market_history)<br>
 * [EntrustedRecord](07entrustedRecord)<br>
-* [Optional information](23Optional_information)<br>
-* [All Currency Assets](09allCurrency_assets)<br>
-* [Quote information](18Quote_information)<br>
-* [Currency Quote](10currencyQuote)<br>
 **Account API**
 * [Query login information](04get_login_information)<br>
 * [My Current Assets](14my_current_assets)<br>
-* [User total assets](22User_total_assets)<br>
-* [Iqt CurrencyUser Assets](08iqtCurrencyUser_assets)<br>
-* [wallet assets](25wallet_assets)<br>
-* [Deposit](26deposit)<br>
-* [HistoryFilling Assets](27historyFilling_assets)<br>
-* [AddNewWithdrawAddress](28addNewWithdrawAddress)<br>
-* [DeleteWithdrawAddress](29DeleteWithdrawAddress)<br>
-* [WithdrawAsset](30WithdrawAsset)<br>
-* [Tick Record](31Tick_record)<br>
-* [Asset Transger](32Asset_transfer)<br>
-* [Asset Transfer Record](33Asset_transfer_record)<br>
-* [FindAccount Assets](21findAccount_assets)<br>
 **Transaction API**
 * [Currency tradePair](24tradePair)<br>
 * [SubmitOrder](06submit_order)<br>
