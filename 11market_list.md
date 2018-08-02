@@ -27,7 +27,7 @@
    POST https://api.5iquant.org/api/market/list
    #Request.Body
    {
-     -- public parameters --
+     version=01
    }
 ```
 ```
