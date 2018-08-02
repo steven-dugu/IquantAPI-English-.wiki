@@ -35,26 +35,31 @@
 
 ```
 # request
-  POST https://api.5iquant.org/api/trade/myTrades/${path}
+  POST https://api.5iquant.org/api/trade/myTrades/ETH_BTC
   #Request.Body
   {
-    -- public parameters --
+    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&version=01
   }
-```
-```
+
 # response
 {
   "success": true,
   "ret": "200",
-  "msg": "Querywassuccessful",
-  "data":[
-  {
-    "addTime": "2018-06-13 12:19:00",
-    "money": "0.03812158",
-    "price": "1.61E-5",
-    "num": "2367.8",
-    "type": "buy",
-    "pairName": "IQT/BTC"
-  }
-      ]
+  "msg": "查询成功",
+  "data":[{
+		"addTime": "2018-07-31 18:08:35",
+		"money": "0.536317",
+		"price": "1.536725",
+		"num": "0.349",
+		"type": "sell",
+		"pairName": "ETH/BTC"
+	}, {
+		"addTime": "2018-07-31 18:08:27",
+		"money": "0.572529",
+		"price": "0.521904",
+		"num": "1.097",
+		"type": "buy",
+		"pairName": "ETH/BTC"
+	}]
+ }
 ```
