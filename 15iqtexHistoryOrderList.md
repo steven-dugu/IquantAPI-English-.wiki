@@ -10,9 +10,9 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  |start|Number|non-fixed|page load|
-  |limit|Number|Non-fixed|How many data per page|
-  |currencyId|Number|Non-fixed|pass the corresponding currencyId (currency pair Id) according to user requirements|
+  |start|Number|no|page load, default 0|
+  |limit|Number|no|How many data per page,default 10|
+  |currencyId|Number|no|pass the corresponding currencyId (currency pair Id) according to user requirements,default 0|
 
 * Return value description:
 
@@ -46,13 +46,8 @@
   POST https://api.5iquant.org/api/trade/iqtexHistoryOrderList
   #Request.Body
   {
-    -- public parameters --
-    "start": "1",
-    "limit": "10",
-    "currencyId": "83"
+    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyId=0&version=01
   }
-```
-```
 #response
 {
   "success": true,
