@@ -32,10 +32,10 @@
 
 ```
 # request
-  POST https://api.5iquant.org/api/trade/myAssets/${path}
+  POST https://api.5iquant.org/api/trade/myAssets/ETH_BTC
   #Request.Body
   {
-    -- public parameters --
+    access_token=1eee6b4d9-28dd-40b7-8205-bbb20def1549&version=01
   }
 ```
 ```
@@ -44,12 +44,15 @@
   "success": true,
   "ret": "200",
   "msg": "Querywassuccessful",
-  "data":[
-  {
-      "AssetBalance": "8888.13115195514",
-      "AssetFrozon": "0.008516992",
-      "name": "BTC"
-  }
+  "data":[{
+      "AssetBalance": "8888.13115195514",
+      "AssetFrozon": "0.008516992",
+      "name": "BTC"
+  }, {
+      "AssetBalance": "9999999502.813",
+      "AssetFrozon": "589.48",
+      "name": "ETH"
+  }
       ]
     }
 ```
